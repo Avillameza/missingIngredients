@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Local database (SQLite)
+db.sqlite3
+
+# Environment variables / secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
