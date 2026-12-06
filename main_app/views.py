@@ -1,7 +1,12 @@
-# from django.shortcuts import render
 # main_app/views.py
-from django.http import HttpResponse
+from django.shortcuts import render
 
 def home(request):
-    # This handles incoming requests and returns a response
-    return HttpResponse("Hello, World! This is my first Django view.")
+    # This dictionary holds data you want to pass to your frontend HTML
+    context = {
+        'title': 'My First Django App',
+        'view_count': 1
+    }
+    
+    # Render takes the request, the template path, and the context data
+    return render(request, 'main_app/index.html', context)
